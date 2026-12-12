@@ -1,0 +1,49 @@
+{
+  "json_format_version": [
+    1,
+    0
+  ],
+  "smartctl": {
+    "exit_status": 0
+  },
+  "device": {
+    "protocol": "NVMe"
+  },
+  "model_name": "Synthetic NVMe 2TB",
+  "serial_number": "DEMO-NVME-SERIAL",
+  "firmware_version": "DEMO2",
+  "user_capacity": {
+    "bytes": 2000398934016
+  },
+  "smart_status": {
+    "passed": true
+  },
+  "nvme_smart_health_information_log": {
+    "critical_warning": 0,
+    "temperature": 39,
+    "available_spare": 100,
+    "available_spare_threshold": 10,
+    "percentage_used": 7,
+    "data_units_read": 456789,
+    "data_units_written": 234567,
+    "host_reads_s": "18446744073709551618",
+    "power_cycles": 64,
+    "power_on_hours": 980,
+    "unsafe_shutdowns": 0,
+    "media_errors": 0,
+    "num_err_log_entries": 0
+  },
+  "nvme_self_test_log": {
+    "current_self_test_operation": {
+      "value": 1
+    },
+    "current_self_test_completion_percent": 50,
+    "table": [
+      {
+        "self_test_result": {
+          "value": 0
+        }
+      }
+    ]
+  }
+}

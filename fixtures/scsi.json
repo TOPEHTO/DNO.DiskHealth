@@ -1,0 +1,48 @@
+{
+  "json_format_version": [
+    1,
+    0
+  ],
+  "smartctl": {
+    "exit_status": 0
+  },
+  "model_name": "Демонстрационный SAS HDD",
+  "device": {
+    "protocol": "SCSI"
+  },
+  "smart_status": {
+    "passed": true
+  },
+  "temperature": {
+    "current": 38
+  },
+  "user_capacity": {
+    "bytes": 1200000000000
+  },
+  "scsi_grown_defect_list": 0,
+  "scsi_error_counter_log": {
+    "read": {
+      "total_uncorrected_errors": 0
+    },
+    "write": {
+      "total_uncorrected_errors": 0
+    },
+    "verify": {
+      "total_uncorrected_errors": 0
+    }
+  },
+  "scsi_self_test_0": {
+    "result": {
+      "value": 0
+    },
+    "code": {
+      "value": 1
+    },
+    "power_on_time": {
+      "hours": 120
+    }
+  },
+  "scsi_self_test_status": {
+    "in_progress": false
+  }
+}

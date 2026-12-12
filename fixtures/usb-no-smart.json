@@ -1,0 +1,19 @@
+{
+  "json_format_version": [
+    1,
+    0
+  ],
+  "smartctl": {
+    "exit_status": 0
+  },
+  "model_name": "Демонстрационная USB-флешка",
+  "device": {
+    "protocol": "USB"
+  },
+  "user_capacity": {
+    "bytes": 32000000000
+  },
+  "smart_support": {
+    "available": false
+  }
+}
