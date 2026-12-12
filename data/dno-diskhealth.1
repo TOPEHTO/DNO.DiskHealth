@@ -1,0 +1,39 @@
+.TH DNO-DISKHEALTH 1 "November 2026" "DNO.DiskHealth 0.4.0"
+.SH NAME
+dno-diskhealth \- graphical SMART health monitor for HDD and SSD
+.SH SYNOPSIS
+.B dno-diskhealth
+.RI [ options ]
+.SH DESCRIPTION
+DNO.DiskHealth displays ATA and NVMe storage diagnostics, temperature history
+and privacy-preserving reports. Run the GUI as an ordinary user. Startup discovery and the Scan button
+request authorization through the desktop polkit agent. A restricted system
+D-Bus service reads hardware diagnostics using smartctl. The drive tools tab
+provides short/long/abort self-tests and confirmed SMART, APM, AAM and ATA
+standby settings through a separate authorization action. SCSI health counters
+and controller targets returned by smartctl discovery are supported.
+.SH OPTIONS
+.TP
+.B --demo
+Use synthetic data without accessing disks or requesting elevated privileges.
+.TP
+.BI --lang " ru|en"
+Select Russian or English interface text.
+.TP
+.B --help
+Show command-line help.
+.TP
+.B --version
+Show the application version.
+.SH NOTES
+Monitoring runs only while the application remains open, including in the tray.
+SMART cannot guarantee that a drive will not fail. USB bridge support depends on
+smartmontools and the hardware. No formatting, erase or firmware update operations are provided.
+Drive setting changes are explicit, require authorization and depend on hardware.
+.SH FILES
+Settings and local SQLite history use the user's XDG directories.
+.SH SEE ALSO
+.BR smartctl (8),
+.BR polkit (8)
+.SH LICENSE
+GPL-3.0-or-later.

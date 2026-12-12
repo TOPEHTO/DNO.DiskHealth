@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=DNO.DiskHealth
+GenericName=Disk health monitor
+GenericName[ru]=Монитор состояния накопителей
+Comment=Read SMART health information for HDD and SSD
+Comment[ru]=Просмотр состояния HDD и SSD по данным SMART
+Exec=dno-diskhealth
+Icon=org.dno.DiskHealth
+Terminal=false
+Categories=System;Monitor;
+Keywords=SMART;SSD;HDD;NVMe;
+

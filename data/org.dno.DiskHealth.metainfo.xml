@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.dno.DiskHealth</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>DNO.DiskHealth</name>
+  <summary>Monitor HDD and SSD health through SMART diagnostics</summary>
+  <summary xml:lang="ru">Диагностика состояния HDD и SSD по данным SMART</summary>
+  <description><p>A native Qt application for reading storage health, temperature and usage data. Includes local history, reports and an offline demonstration mode.</p></description>
+  <launchable type="desktop-id">org.dno.DiskHealth.desktop</launchable>
+  <provides><binary>dno-diskhealth</binary></provides>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="0.4.0" date="2026-11-25"/></releases>
+</component>
+

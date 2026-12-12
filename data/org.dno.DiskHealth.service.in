@@ -1,0 +1,6 @@
+[D-BUS Service]
+Name=org.dno.DiskHealth
+Exec=@CMAKE_INSTALL_FULL_LIBEXECDIR@/dno-diskhealth-service
+User=root
+SystemdService=dno-diskhealth.service
+

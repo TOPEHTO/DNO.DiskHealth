@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN" "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <vendor>DNO.DiskHealth contributors</vendor>
+  <action id="org.dno.DiskHealth.read">
+    <description>Read storage health diagnostics</description>
+    <description xml:lang="ru">Чтение диагностики накопителей</description>
+    <message>Authentication is required to read disk health data</message>
+    <message xml:lang="ru">Для чтения состояния накопителей требуется авторизация</message>
+    <defaults><allow_any>no</allow_any><allow_inactive>no</allow_inactive><allow_active>auth_admin_keep</allow_active></defaults>
+  </action>
+  <action id="org.dno.DiskHealth.modify">
+    <description>Run drive self-tests or change drive settings</description>
+    <description xml:lang="ru">Самотестирование и изменение параметров накопителя</description>
+    <message>Authentication is required to perform the selected drive operation</message>
+    <message xml:lang="ru">Подтвердите выполнение выбранной операции с накопителем</message>
+    <defaults><allow_any>no</allow_any><allow_inactive>no</allow_inactive><allow_active>auth_admin</allow_active></defaults>
+  </action>
+</policyconfig>
+

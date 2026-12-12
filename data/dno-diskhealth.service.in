@@ -1,0 +1,20 @@
+[Unit]
+Description=DNO.DiskHealth diagnostic reader
+[Service]
+Type=dbus
+BusName=org.dno.DiskHealth
+ExecStart=@CMAKE_INSTALL_FULL_LIBEXECDIR@/dno-diskhealth-service
+User=root
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_UNIX
+LockPersonality=true
+MemoryDenyWriteExecute=true
+RestrictRealtime=true
+UMask=0077
+
